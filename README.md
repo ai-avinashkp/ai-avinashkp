@@ -6,7 +6,7 @@ I do deep learning models finetuning, build agentic systems involving fullstack 
 
 ## Let’s Connect
 
-- **LinkedIn:** [linkedin.com/in/avinashkp-ai](https://linkedin.com/in/avinashkp-ai)  
+- **LinkedIn:** [linkedin.com/in/ai-avinashkp](https://linkedin.com/in/ai-avinashkp)  
 - **Email:** [Write a mail](mailto:avinash.k.prajapati.0@gmail.com)
 
 ---
